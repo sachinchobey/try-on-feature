@@ -1,0 +1,114 @@
+
+:root {
+  --color-lenskart-teal: #00BAC6;
+  --color-lenskart-teal-hover: #008C96;
+  --color-lenskart-gold: #FFB703;
+  --color-lenskart-dark: #0B132B;
+  --color-lenskart-card: rgba(15, 23, 42, 0.75);
+  --color-lenskart-border: rgba(255, 255, 255, 0.12);
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-body);
+  background-color: #030712;
+  color: #f3f4f6;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: var(--font-heading);
+}
+
+/* Glassmorphism utilities */
+.glass-panel {
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--color-lenskart-border);
+  box-shadow: 0 20px 40px -15px rgba(0, 0, 0, 0.5);
+}
+
+.glass-card {
+  background: rgba(30, 41, 59, 0.5);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-card:hover {
+  border-color: rgba(0, 186, 198, 0.4);
+  box-shadow: 0 10px 25px -5px rgba(0, 186, 198, 0.15);
+}
+
+/* Glowing text and borders */
+.text-glow-teal {
+  text-shadow: 0 0 15px rgba(0, 186, 198, 0.6);
+}
+
+.border-glow-teal {
+  box-shadow: 0 0 20px rgba(0, 186, 198, 0.4);
+}
+
+/* Mirrored viewport canvas overlay */
+.vto-mirror-layer {
+  transform: scaleX(-1);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.6);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 186, 198, 0.4);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 186, 198, 0.8);
+}
+
+/* Pulse radar ring */
+@keyframes radar-pulse {
+  0% {
+    transform: scale(0.95);
+    opacity: 0.8;
+  }
+  50% {
+    transform: scale(1.05);
+    opacity: 0.4;
+  }
+  100% {
+    transform: scale(0.95);
+    opacity: 0.8;
+  }
+}
+
+.animate-radar {
+  animation: radar-pulse 2.5s infinite ease-in-out;
+}
+
+@keyframes scan-line {
+  0% {
+    top: 0%;
+    opacity: 0.7;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    top: 100%;
+    opacity: 0.7;
+  }
+}
+
+.animate-scan {
+  animation: scan-line 3s infinite linear;
+}
